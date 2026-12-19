@@ -6,7 +6,7 @@ export default function Pricing() {
   return (
     <main>
       <h1>Plans</h1>
-      <p style={{ color: "#a00" }}>Draft pricing — placeholder until Level Up Inc sets final prices.</p>
+      <p style={{ color: "#a00" }}>Draft pricing — placeholder until Level Up World LLC sets final prices.</p>
       <div style={{ display: "flex", gap: 24 }}>
         <section style={{ border: "1px solid #ccc", padding: 16, flex: 1 }}>
           <h2>Free</h2>

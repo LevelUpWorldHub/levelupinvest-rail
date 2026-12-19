@@ -23,7 +23,7 @@ Next.js 16 (App Router) app that wraps the read-only rail in `../src` as a subsc
 ### Why Auth.js + email magic link
 Standard, open-source, no per-user vendor fees, works natively with Next.js and the Drizzle adapter, stores no
 passwords, and adding Google/Apple OAuth later is a one-line provider. Alternatives (Clerk, Supabase Auth) are
-fine but add a vendor and pricing. Decision for Level Up Inc: keep or swap.
+fine but add a vendor and pricing. Decision for Level Up World LLC: keep or swap.
 
 ### Plans (placeholder)
 | | Free | Pro |

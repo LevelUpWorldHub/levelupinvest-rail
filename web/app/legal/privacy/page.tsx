@@ -5,7 +5,7 @@ export default function Privacy() {
         <b>DRAFT — NOT LEGAL ADVICE — REQUIRES REVIEW BY QUALIFIED COUNSEL BEFORE PUBLIC LAUNCH.</b> Placeholder text only.
       </p>
       <h1>Privacy Policy (draft)</h1>
-      <p>[PLACEHOLDER] Level Up Inc (&quot;we&quot;) operates LevelUpInvest.</p>
+      <p>[PLACEHOLDER] Level Up World LLC (&quot;we&quot;) operates LevelUpInvest.</p>
       <h2>What we collect</h2>
       <ul>
         <li>Account: your email address (for sign-in links).</li>
